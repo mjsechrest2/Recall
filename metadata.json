@@ -1,0 +1,6 @@
+{
+  "name": "Recall Intelligence",
+  "description": "Public safety information platform aggregating official US product recalls, deterministic identifier matching, consumer and family product monitoring, recall analytics, and business compliance tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
